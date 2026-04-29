@@ -1,0 +1,14 @@
+.next
+node_modules
+out
+build
+dist
+.env
+.env.local
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+__pycache__/
+.venv/
+GEMINI.md 
+PLAN.md

@@ -1,0 +1,30 @@
+# Runtime dependencies for talk-to-my-sheets.
+# Mirror of pyproject.toml [project.dependencies]. Keep these two in sync.
+#
+# Install with:
+#   pip install -r requirements.txt
+# or:
+#   uv pip install -r requirements.txt
+# or just (uv users):
+#   uv sync
+
+google-adk>=1.15.0,<2.0.0
+gcsfs>=2024.11.0
+google-cloud-logging>=3.12.0,<4.0.0
+google-cloud-aiplatform[evaluation,agent-engines]>=1.130.0
+google-cloud-storage>=2.18.0
+protobuf>=6.31.1,<7.0.0
+pandas>=2.2.0
+numpy>=1.26.0
+openpyxl>=3.1.0
+matplotlib>=3.8.0
+pillow>=10.0.0
+python-dotenv>=1.0.0
+
+# OpenTelemetry — traces (and optionally metrics/logs) exported to Cloud
+# Observability via the official ADK helpers in google.adk.telemetry.google_cloud.
+# The Cloud Trace export uses OTLP/HTTP (telemetry.googleapis.com) — already
+# transitively pulled in by google-adk; we just need the SDK explicitly.
+opentelemetry-api>=1.27.0
+opentelemetry-sdk>=1.27.0
+opentelemetry-instrumentation-google-genai>=0.1.0,<1.0.0
